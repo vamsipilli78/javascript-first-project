@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            border:2px solid black;
+            text-align:center;
+            background-color:skyblue;
+            border-radius:20px;
+            margin:300px;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="reg">Registration</h1>
+        <form  method="get">
+            <label for="drop">Country</label>
+            <select >
+                <option  name="Country" value="India">India</option>
+                <option selected value="Afghastian">Afghastian</option>
+                <option value="Austriala">Austriala</option>
+                <option value="Russia">Russia</option>
+            </select><br>
+            <label for="mul">Hobbies:</label>
+            <select multiple size="1">
+                <option name="hobi" value="Danceing">Danceing</option>
+                <option name="hobies" value="Painting">Painting</option>
+            </select>
+            <label for="text1">Full Name:</label>
+            <input type="text" id="text1" name="fname" placeholder="Enter Your Name" required><br>
+            <label for="num">Phone Number:</label>
+            <input type="text" pattern="[0-9]{10}" title="Enter 10 Numbers" id="num" placeholder="Enter 10Numbers" required><br>
+            <label for="email">Email:</label>
+            <input type="email" placeholder="Enter Your Mail" name="mail" id="email"><br>
+            <label for="num">Age:</label>
+            <input type="number" id="num" name="num" required placeholder="Enter Your Age" min="18" max="60"><br>
+            <label for="check">Languages Known</label>
+            English:<input type="checkbox" name="language" value="en">
+            Hindi:<input type="checkbox" name="language" value="hi">
+            Telugu:<input type="checkbox" name="language" value="te"><br>    
+            <label for="rad">Gender:</label>
+            <label for="rad">Male</label>
+            <input type="radio" id="rad" name="vamsi">
+            <label for="rad">Female</label>
+            <input type="radio" id="rad" name="vamsi"><br>
+            <label for="qual">Qualification</label>
+            <input type="text" name="qualification" id="qual" required minlength="5" maxlength="10"><br>
+            <label for="dt">Month</label>
+            <input type="date" id="month" required><br>
+            <input type="text" readonly value="Pydah College Of Enginnering"><br>
+            <input type="file" multiple>
+            <input type="submit" multiple>
+            <input type="reset">
+            <br>
+            <br>
+
+        </form>
+        <h1>&copy;</h1>
+        <h1>&trade;</h1>
+        <h1>&reg;</h1>
+        <h1>&lt;&gt;</h1>
+        <h1>&pound;</h1>
+        <h1>&#36;</h1>
+        <h1>&yen;</h1>
+        <h1>&#8377;</h1>
+    </div>
+</body>
+</html>
